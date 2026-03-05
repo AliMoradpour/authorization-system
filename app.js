@@ -12,3 +12,5 @@ app.use(AllRouters);
 
 app.use(notFoundError);
 app.use(errorHandler);
+
+app.listen(3000, "Server Runs at http://localhost:3000");
