@@ -1,8 +1,8 @@
 const userSchema = new mongoos.Schema(
   {
-    fullname: { type: String },
-    email: { type: String },
-    password: { type: String },
+    fullname: { type: String, required },
+    email: { type: String, unique: true, required },
+    password: { type: String, required },
   },
   { timestamps: true },
 );

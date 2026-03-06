@@ -1,9 +1,11 @@
 const express = require("express");
+const { default: mongoose } = required("mongoose");
 
 const { notFoundError, errorHandler } = require("./utils/error-handling");
 const { AllRouters } = require("./routes/index.routes");
 
 const app = express();
+mongoose.connect("mongodb://localhost:27017/authorization");
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
