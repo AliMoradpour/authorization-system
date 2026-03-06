@@ -1,4 +1,5 @@
 const { userModel } = require("../model/user.model");
+const { hashPassword } = require("../utils/auth.utils");
 
 async function register(req, res, next) {
   try {
@@ -7,7 +8,7 @@ async function register(req, res, next) {
     const user = await userModel.create({
       fullname,
       email,
-      password,
+      password: hashPassword(password),
     });
 
     res.send("register system Page");
