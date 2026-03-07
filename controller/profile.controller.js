@@ -1,5 +1,5 @@
 async function getProfile(req, res, next) {
-  return req.user;
+  return res.send(req.user);
 }
 
 module.exports = {
