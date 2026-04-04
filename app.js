@@ -1,5 +1,5 @@
-const express = require("express");
-const { default: mongoose } = required("mongoose");
+const { default: mongoose } = require("mongoose");
+const express = require("express")
 
 const { notFoundError, errorHandler } = require("./utils/error-handling");
 const { AllRouters } = require("./routes/index.routes");
